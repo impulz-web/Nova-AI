@@ -1,0 +1,6 @@
+{
+  "name": "NovaAI",
+  "description": "Premium, modern landing page for NovaAI - A fictional next-generation AI productivity platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
